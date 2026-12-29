@@ -1,0 +1,1010 @@
+[
+    {
+        "image": "image1.jpg",
+        "confidence": 0.9066888093948364,
+        "label": "person",
+        "color": [
+            58,
+            58,
+            58
+        ],
+        "size": 141680,
+        "position": "x=1512, y=1186"
+    },
+    {
+        "image": "image1.jpg",
+        "confidence": 0.7172622084617615,
+        "label": "car",
+        "color": [
+            83,
+            86,
+            92
+        ],
+        "size": 22032,
+        "position": "x=189, y=920"
+    },
+    {
+        "image": "image1.jpg",
+        "confidence": 0.5496323704719543,
+        "label": "car",
+        "color": [
+            90,
+            92,
+            98
+        ],
+        "size": 20748,
+        "position": "x=135, y=913"
+    },
+    {
+        "image": "image1.jpg",
+        "confidence": 0.5354801416397095,
+        "label": "car",
+        "color": [
+            59,
+            60,
+            64
+        ],
+        "size": 15616,
+        "position": "x=206, y=976"
+    },
+    {
+        "image": "image1.jpg",
+        "confidence": 0.5336177349090576,
+        "label": "car",
+        "color": [
+            86,
+            88,
+            93
+        ],
+        "size": 28548,
+        "position": "x=2370, y=992"
+    },
+    {
+        "image": "image1.jpg",
+        "confidence": 0.5233038067817688,
+        "label": "car",
+        "color": [
+            47,
+            50,
+            59
+        ],
+        "size": 10496,
+        "position": "x=64, y=897"
+    },
+    {
+        "image": "image1.jpg",
+        "confidence": 0.4264496862888336,
+        "label": "car",
+        "color": [
+            61,
+            63,
+            70
+        ],
+        "size": 6048,
+        "position": "x=2512, y=996"
+    },
+    {
+        "image": "image1.jpg",
+        "confidence": 0.32360467314720154,
+        "label": "truck",
+        "color": [
+            92,
+            89,
+            82
+        ],
+        "size": 535194,
+        "position": "x=1460, y=973"
+    },
+    {
+        "image": "image1.jpg",
+        "confidence": 0.2651497423648834,
+        "label": "car",
+        "color": [
+            107,
+            106,
+            107
+        ],
+        "size": 9546,
+        "position": "x=109, y=933"
+    },
+    {
+        "image": "image1.jpg",
+        "confidence": 0.20173104107379913,
+        "label": "car",
+        "color": [
+            64,
+            67,
+            73
+        ],
+        "size": 3213,
+        "position": "x=2480, y=1002"
+    },
+    {
+        "image": "image1.jpg",
+        "confidence": 0.18374347686767578,
+        "label": "car",
+        "color": [
+            97,
+            98,
+            102
+        ],
+        "size": 11748,
+        "position": "x=174, y=947"
+    },
+    {
+        "image": "image1.jpg",
+        "confidence": 0.16951271891593933,
+        "label": "traffic light",
+        "color": [
+            82,
+            74,
+            69
+        ],
+        "size": 9167,
+        "position": "x=1355, y=700"
+    },
+    {
+        "image": "image1.jpg",
+        "confidence": 0.16752633452415466,
+        "label": "traffic light",
+        "color": [
+            83,
+            66,
+            61
+        ],
+        "size": 26460,
+        "position": "x=1589, y=617"
+    },
+    {
+        "image": "image1.jpg",
+        "confidence": 0.1630401909351349,
+        "label": "car",
+        "color": [
+            93,
+            93,
+            87
+        ],
+        "size": 7738,
+        "position": "x=2170, y=978"
+    },
+    {
+        "image": "image10.jpg",
+        "confidence": 0.8069795966148376,
+        "label": "car",
+        "color": [
+            131,
+            132,
+            135
+        ],
+        "size": 860,
+        "position": "x=27, y=257"
+    },
+    {
+        "image": "image10.jpg",
+        "confidence": 0.7890024781227112,
+        "label": "car",
+        "color": [
+            82,
+            81,
+            82
+        ],
+        "size": 3120,
+        "position": "x=501, y=368"
+    },
+    {
+        "image": "image10.jpg",
+        "confidence": 0.7342919111251831,
+        "label": "car",
+        "color": [
+            92,
+            94,
+            97
+        ],
+        "size": 1710,
+        "position": "x=532, y=336"
+    },
+    {
+        "image": "image10.jpg",
+        "confidence": 0.666581392288208,
+        "label": "car",
+        "color": [
+            113,
+            114,
+            114
+        ],
+        "size": 1053,
+        "position": "x=556, y=309"
+    },
+    {
+        "image": "image10.jpg",
+        "confidence": 0.6626898646354675,
+        "label": "car",
+        "color": [
+            81,
+            81,
+            84
+        ],
+        "size": 315,
+        "position": "x=664, y=248"
+    },
+    {
+        "image": "image10.jpg",
+        "confidence": 0.6050887107849121,
+        "label": "car",
+        "color": [
+            78,
+            76,
+            79
+        ],
+        "size": 483,
+        "position": "x=593, y=276"
+    },
+    {
+        "image": "image10.jpg",
+        "confidence": 0.6031821966171265,
+        "label": "car",
+        "color": [
+            123,
+            123,
+            123
+        ],
+        "size": 825,
+        "position": "x=575, y=292"
+    },
+    {
+        "image": "image10.jpg",
+        "confidence": 0.5044587850570679,
+        "label": "car",
+        "color": [
+            154,
+            151,
+            151
+        ],
+        "size": 414,
+        "position": "x=615, y=257"
+    },
+    {
+        "image": "image10.jpg",
+        "confidence": 0.44925764203071594,
+        "label": "car",
+        "color": [
+            131,
+            125,
+            125
+        ],
+        "size": 348,
+        "position": "x=174, y=213"
+    },
+    {
+        "image": "image10.jpg",
+        "confidence": 0.25492843985557556,
+        "label": "car",
+        "color": [
+            118,
+            120,
+            121
+        ],
+        "size": 264,
+        "position": "x=633, y=244"
+    },
+    {
+        "image": "image10.jpg",
+        "confidence": 0.22424452006816864,
+        "label": "car",
+        "color": [
+            127,
+            126,
+            127
+        ],
+        "size": 1716,
+        "position": "x=591, y=326"
+    },
+    {
+        "image": "image10.jpg",
+        "confidence": 0.2231721431016922,
+        "label": "boat",
+        "color": [
+            161,
+            133,
+            124
+        ],
+        "size": 494,
+        "position": "x=402, y=191"
+    },
+    {
+        "image": "image10.jpg",
+        "confidence": 0.21996799111366272,
+        "label": "bus",
+        "color": [
+            142,
+            140,
+            136
+        ],
+        "size": 529,
+        "position": "x=661, y=220"
+    },
+    {
+        "image": "image10.jpg",
+        "confidence": 0.20808054506778717,
+        "label": "truck",
+        "color": [
+            143,
+            141,
+            138
+        ],
+        "size": 528,
+        "position": "x=662, y=221"
+    },
+    {
+        "image": "image10.jpg",
+        "confidence": 0.20543284714221954,
+        "label": "car",
+        "color": [
+            133,
+            135,
+            137
+        ],
+        "size": 270,
+        "position": "x=647, y=232"
+    },
+    {
+        "image": "image10.jpg",
+        "confidence": 0.20495179295539856,
+        "label": "car",
+        "color": [
+            87,
+            113,
+            146
+        ],
+        "size": 221,
+        "position": "x=695, y=239"
+    },
+    {
+        "image": "image10.jpg",
+        "confidence": 0.17390044033527374,
+        "label": "train",
+        "color": [
+            109,
+            112,
+            121
+        ],
+        "size": 32319,
+        "position": "x=497, y=270"
+    },
+    {
+        "image": "image10.jpg",
+        "confidence": 0.1715163141489029,
+        "label": "car",
+        "color": [
+            122,
+            126,
+            128
+        ],
+        "size": 300,
+        "position": "x=314, y=199"
+    },
+    {
+        "image": "image10.jpg",
+        "confidence": 0.17036575078964233,
+        "label": "truck",
+        "color": [
+            127,
+            126,
+            127
+        ],
+        "size": 1794,
+        "position": "x=591, y=325"
+    },
+    {
+        "image": "image2.jpg",
+        "confidence": 0.9270420670509338,
+        "label": "car",
+        "color": [
+            78,
+            79,
+            80
+        ],
+        "size": 170430,
+        "position": "x=981, y=1606"
+    },
+    {
+        "image": "image2.jpg",
+        "confidence": 0.8804445266723633,
+        "label": "car",
+        "color": [
+            113,
+            113,
+            110
+        ],
+        "size": 170880,
+        "position": "x=772, y=1418"
+    },
+    {
+        "image": "image2.jpg",
+        "confidence": 0.8611699342727661,
+        "label": "person",
+        "color": [
+            147,
+            139,
+            132
+        ],
+        "size": 31066,
+        "position": "x=308, y=1205"
+    },
+    {
+        "image": "image2.jpg",
+        "confidence": 0.8278385996818542,
+        "label": "car",
+        "color": [
+            123,
+            126,
+            123
+        ],
+        "size": 85749,
+        "position": "x=394, y=1033"
+    },
+    {
+        "image": "image2.jpg",
+        "confidence": 0.8037542104721069,
+        "label": "car",
+        "color": [
+            106,
+            103,
+            101
+        ],
+        "size": 141087,
+        "position": "x=620, y=1149"
+    },
+    {
+        "image": "image2.jpg",
+        "confidence": 0.7709115743637085,
+        "label": "car",
+        "color": [
+            86,
+            93,
+            78
+        ],
+        "size": 23046,
+        "position": "x=69, y=701"
+    },
+    {
+        "image": "image2.jpg",
+        "confidence": 0.7374879121780396,
+        "label": "person",
+        "color": [
+            56,
+            50,
+            45
+        ],
+        "size": 26624,
+        "position": "x=1107, y=1249"
+    },
+    {
+        "image": "image2.jpg",
+        "confidence": 0.6700810790061951,
+        "label": "person",
+        "color": [
+            117,
+            111,
+            111
+        ],
+        "size": 18360,
+        "position": "x=1484, y=1675"
+    },
+    {
+        "image": "image2.jpg",
+        "confidence": 0.6102259755134583,
+        "label": "car",
+        "color": [
+            112,
+            114,
+            110
+        ],
+        "size": 85136,
+        "position": "x=319, y=855"
+    },
+    {
+        "image": "image2.jpg",
+        "confidence": 0.2777988910675049,
+        "label": "car",
+        "color": [
+            108,
+            109,
+            104
+        ],
+        "size": 3528,
+        "position": "x=61, y=559"
+    },
+    {
+        "image": "image2.jpg",
+        "confidence": 0.2770729064941406,
+        "label": "person",
+        "color": [
+            119,
+            108,
+            94
+        ],
+        "size": 4730,
+        "position": "x=996, y=1021"
+    },
+    {
+        "image": "image2.jpg",
+        "confidence": 0.18083201348781586,
+        "label": "motorcycle",
+        "color": [
+            98,
+            94,
+            94
+        ],
+        "size": 136353,
+        "position": "x=150, y=1773"
+    },
+    {
+        "image": "image2.jpg",
+        "confidence": 0.17482613027095795,
+        "label": "car",
+        "color": [
+            114,
+            115,
+            113
+        ],
+        "size": 134640,
+        "position": "x=1162, y=1910"
+    },
+    {
+        "image": "image3.jpg",
+        "confidence": 0.8738171458244324,
+        "label": "person",
+        "color": [
+            78,
+            68,
+            50
+        ],
+        "size": 6867,
+        "position": "x=508, y=431"
+    },
+    {
+        "image": "image3.jpg",
+        "confidence": 0.8098183870315552,
+        "label": "person",
+        "color": [
+            46,
+            64,
+            42
+        ],
+        "size": 2706,
+        "position": "x=552, y=353"
+    },
+    {
+        "image": "image3.jpg",
+        "confidence": 0.8042016625404358,
+        "label": "person",
+        "color": [
+            57,
+            49,
+            42
+        ],
+        "size": 1728,
+        "position": "x=525, y=343"
+    },
+    {
+        "image": "image3.jpg",
+        "confidence": 0.7629059553146362,
+        "label": "person",
+        "color": [
+            59,
+            47,
+            41
+        ],
+        "size": 1500,
+        "position": "x=684, y=337"
+    },
+    {
+        "image": "image3.jpg",
+        "confidence": 0.7548921704292297,
+        "label": "person",
+        "color": [
+            66,
+            55,
+            45
+        ],
+        "size": 1863,
+        "position": "x=700, y=341"
+    },
+    {
+        "image": "image3.jpg",
+        "confidence": 0.7265618443489075,
+        "label": "car",
+        "color": [
+            46,
+            59,
+            58
+        ],
+        "size": 5092,
+        "position": "x=816, y=301"
+    },
+    {
+        "image": "image3.jpg",
+        "confidence": 0.7134361267089844,
+        "label": "person",
+        "color": [
+            46,
+            40,
+            43
+        ],
+        "size": 686,
+        "position": "x=684, y=283"
+    },
+    {
+        "image": "image3.jpg",
+        "confidence": 0.5716503262519836,
+        "label": "car",
+        "color": [
+            57,
+            52,
+            42
+        ],
+        "size": 9882,
+        "position": "x=616, y=341"
+    },
+    {
+        "image": "image3.jpg",
+        "confidence": 0.4065954089164734,
+        "label": "person",
+        "color": [
+            95,
+            81,
+            70
+        ],
+        "size": 280,
+        "position": "x=640, y=269"
+    },
+    {
+        "image": "image3.jpg",
+        "confidence": 0.19873440265655518,
+        "label": "chair",
+        "color": [
+            46,
+            44,
+            32
+        ],
+        "size": 6486,
+        "position": "x=409, y=374"
+    },
+    {
+        "image": "image4.jpg",
+        "confidence": 0.9161965847015381,
+        "label": "person",
+        "color": [
+            47,
+            43,
+            44
+        ],
+        "size": 27267,
+        "position": "x=478, y=866"
+    },
+    {
+        "image": "image4.jpg",
+        "confidence": 0.8403329849243164,
+        "label": "person",
+        "color": [
+            59,
+            56,
+            55
+        ],
+        "size": 20475,
+        "position": "x=152, y=780"
+    },
+    {
+        "image": "image4.jpg",
+        "confidence": 0.6552291512489319,
+        "label": "truck",
+        "color": [
+            127,
+            83,
+            80
+        ],
+        "size": 365148,
+        "position": "x=350, y=612"
+    },
+    {
+        "image": "image4.jpg",
+        "confidence": 0.3823792338371277,
+        "label": "train",
+        "color": [
+            127,
+            68,
+            63
+        ],
+        "size": 396288,
+        "position": "x=571, y=610"
+    },
+    {
+        "image": "image4.jpg",
+        "confidence": 0.30553513765335083,
+        "label": "truck",
+        "color": [
+            92,
+            67,
+            61
+        ],
+        "size": 198810,
+        "position": "x=607, y=799"
+    },
+    {
+        "image": "image4.jpg",
+        "confidence": 0.20363901555538177,
+        "label": "suitcase",
+        "color": [
+            83,
+            82,
+            88
+        ],
+        "size": 1820,
+        "position": "x=935, y=806"
+    },
+    {
+        "image": "image5.jpg",
+        "confidence": 0.4595355987548828,
+        "label": "kite",
+        "color": [
+            221,
+            229,
+            235
+        ],
+        "size": 425,
+        "position": "x=1097, y=40"
+    },
+    {
+        "image": "image5.jpg",
+        "confidence": 0.26747822761535645,
+        "label": "traffic light",
+        "color": [
+            104,
+            95,
+            92
+        ],
+        "size": 2842,
+        "position": "x=575, y=307"
+    },
+    {
+        "image": "image5.jpg",
+        "confidence": 0.19724249839782715,
+        "label": "traffic light",
+        "color": [
+            94,
+            81,
+            72
+        ],
+        "size": 1334,
+        "position": "x=554, y=191"
+    },
+    {
+        "image": "image5.jpg",
+        "confidence": 0.18009385466575623,
+        "label": "traffic light",
+        "color": [
+            126,
+            114,
+            105
+        ],
+        "size": 2438,
+        "position": "x=650, y=114"
+    },
+    {
+        "image": "image6.jpg",
+        "confidence": 0.38802146911621094,
+        "label": "person",
+        "color": [
+            71,
+            85,
+            96
+        ],
+        "size": 9398,
+        "position": "x=214, y=140"
+    },
+    {
+        "image": "image6.jpg",
+        "confidence": 0.34241390228271484,
+        "label": "clock",
+        "color": [
+            169,
+            177,
+            182
+        ],
+        "size": 5112,
+        "position": "x=48, y=450"
+    },
+    {
+        "image": "image6.jpg",
+        "confidence": 0.317417174577713,
+        "label": "person",
+        "color": [
+            114,
+            103,
+            100
+        ],
+        "size": 2016,
+        "position": "x=169, y=188"
+    },
+    {
+        "image": "image6.jpg",
+        "confidence": 0.1976231336593628,
+        "label": "clock",
+        "color": [
+            35,
+            127,
+            207
+        ],
+        "size": 2024,
+        "position": "x=228, y=254"
+    },
+    {
+        "image": "image6.jpg",
+        "confidence": 0.1526956707239151,
+        "label": "person",
+        "color": [
+            82,
+            77,
+            74
+        ],
+        "size": 2898,
+        "position": "x=194, y=161"
+    },
+    {
+        "image": "image7.jpg",
+        "confidence": 0.6915600299835205,
+        "label": "train",
+        "color": [
+            173,
+            78,
+            73
+        ],
+        "size": 741680,
+        "position": "x=1125, y=672"
+    },
+    {
+        "image": "image7.jpg",
+        "confidence": 0.6731293797492981,
+        "label": "person",
+        "color": [
+            137,
+            115,
+            95
+        ],
+        "size": 6996,
+        "position": "x=301, y=635"
+    },
+    {
+        "image": "image7.jpg",
+        "confidence": 0.663148045539856,
+        "label": "person",
+        "color": [
+            116,
+            111,
+            109
+        ],
+        "size": 3465,
+        "position": "x=387, y=566"
+    },
+    {
+        "image": "image7.jpg",
+        "confidence": 0.5209129452705383,
+        "label": "person",
+        "color": [
+            136,
+            117,
+            110
+        ],
+        "size": 1848,
+        "position": "x=418, y=567"
+    },
+    {
+        "image": "image7.jpg",
+        "confidence": 0.17683112621307373,
+        "label": "person",
+        "color": [
+            154,
+            133,
+            109
+        ],
+        "size": 4200,
+        "position": "x=323, y=630"
+    },
+    {
+        "image": "image8.jpg",
+        "confidence": 0.5936564803123474,
+        "label": "boat",
+        "color": [
+            95,
+            121,
+            165
+        ],
+        "size": 4080,
+        "position": "x=856, y=168"
+    },
+    {
+        "image": "image8.jpg",
+        "confidence": 0.5419467687606812,
+        "label": "truck",
+        "color": [
+            128,
+            133,
+            135
+        ],
+        "size": 3300,
+        "position": "x=748, y=414"
+    },
+    {
+        "image": "image8.jpg",
+        "confidence": 0.2995243966579437,
+        "label": "kite",
+        "color": [
+            89,
+            123,
+            163
+        ],
+        "size": 144,
+        "position": "x=98, y=249"
+    },
+    {
+        "image": "image8.jpg",
+        "confidence": 0.16636593639850616,
+        "label": "traffic light",
+        "color": [
+            49,
+            45,
+            33
+        ],
+        "size": 225,
+        "position": "x=252, y=536"
+    },
+    {
+        "image": "image8.jpg",
+        "confidence": 0.15119387209415436,
+        "label": "car",
+        "color": [
+            83,
+            77,
+            68
+        ],
+        "size": 627,
+        "position": "x=674, y=567"
+    },
+    {
+        "image": "image9.jpg",
+        "confidence": 0.6014333367347717,
+        "label": "person",
+        "color": [
+            126,
+            110,
+            114
+        ],
+        "size": 7056,
+        "position": "x=288, y=124"
+    },
+    {
+        "image": "image9.jpg",
+        "confidence": 0.31730517745018005,
+        "label": "traffic light",
+        "color": [
+            128,
+            125,
+            133
+        ],
+        "size": 228,
+        "position": "x=501, y=65"
+    },
+    {
+        "image": "image9.jpg",
+        "confidence": 0.15377427637577057,
+        "label": "traffic light",
+        "color": [
+            156,
+            155,
+            163
+        ],
+        "size": 546,
+        "position": "x=501, y=74"
+    }
+]

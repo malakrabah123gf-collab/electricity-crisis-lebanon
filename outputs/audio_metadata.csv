@@ -1,0 +1,6 @@
+﻿audio,duration_seconds,sample_rate,channels,language,transcript_characters,file_size_MB
+audio1.wav,189.61,16000,1,ar,1719,5.79
+audio2.wav,114.68,16000,1,ar,1383,3.5
+audio3.wav,99.87,16000,1,ar,1016,3.05
+audio4.wav,170.67,16000,1,ar,1951,5.21
+audio5.wav,138.31,16000,1,ar,1406,4.22
